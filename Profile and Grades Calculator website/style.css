@@ -1,0 +1,77 @@
+
+		
+		p {
+			color: rgb(255, 123, 0);
+			text-transform: capitalize;
+            text-align: center;
+        }
+        * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: url("sds.jpg") no-repeat center center fixed;
+    background-size: cover;
+    align-items: center;
+    padding: 20px;
+}
+
+header, main, footer {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #222;
+   
+    margin-bottom: 10px;
+}
+
+p {
+    color: rgb(255, 123, 0);
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: rgb(255, 123, 0);
+    color: white;
+    text-transform: uppercase;
+  
+}
+
+tr:hover {
+    background-color: #fff5eb;
+}
+
+footer {
+   
+    color: #555;
+}
+
+ol, ul {
+    display: table;
+    margin: auto;
+    text-align: center;
+}
